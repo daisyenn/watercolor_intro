@@ -103,9 +103,9 @@ export default function Home() {
                 <svg viewBox="0 0 200 40" className="absolute -bottom-1 left-0 -z-10 h-6 w-full" preserveAspectRatio="none" aria-hidden>
                   <path d="M4 26 C50 18 120 30 196 20" stroke={pigment.rose} strokeWidth="16" strokeLinecap="round" fill="none" opacity="0.4" filter="url(#dry-brush)" />
                 </svg>
-                筆
+                
               </span>
-              。
+              
             </h1>
             <p className="mb-12 max-w-md text-[15px] leading-9 text-ink/80">
               水彩以水調色，以紙留白。它無法被完全掌控——顏料在濕潤的紙上流動、沉澱、乾涸，每一筆都留下時間的痕跡。這裡記錄我們對這門古老技藝的熱愛。
