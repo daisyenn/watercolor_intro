@@ -96,9 +96,9 @@ export default function Home() {
           <div className="relative">
             <VisitorWelcome />
             <h1 className="mb-10 text-[2.6rem] font-light leading-[1.45] tracking-[0.15em] md:text-[3.6rem]">
-              水，
+              透過水彩
               <br />
-              是最溫柔的
+              記錄生活中的美好
               <span className="relative inline-block">
                 <svg viewBox="0 0 200 40" className="absolute -bottom-1 left-0 -z-10 h-6 w-full" preserveAspectRatio="none" aria-hidden>
                   <path d="M4 26 C50 18 120 30 196 20" stroke={pigment.rose} strokeWidth="16" strokeLinecap="round" fill="none" opacity="0.4" filter="url(#dry-brush)" />
